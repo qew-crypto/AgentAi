@@ -1,0 +1,4 @@
+.env
+agent_workspace/.agent_config.json
+__pycache__/
+.venv/
